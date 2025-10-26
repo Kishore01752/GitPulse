@@ -1,0 +1,5 @@
+{
+  "name": "GitHub Profile Visualizer",
+  "description": "An interactive dashboard to visualize GitHub user profiles, including repository analysis, contribution heatmaps, language distributions, and commit timelines. Users can export the entire dashboard as a PDF.",
+  "requestFramePermissions": []
+}
